@@ -1,1 +1,1 @@
-JavaScript 코딩 컨벤션
+https://velog.io/@cada/자바스크립트-코딩-및-네이밍-컨벤션-1편
