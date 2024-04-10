@@ -1,5 +1,5 @@
-## Git Commit Message Convention
-### 1. Commit Message Format
+# Git Commit Message Convention
+## 1. Commit Message Format
 ```
 Type : subject
 
@@ -13,7 +13,7 @@ footer
 **제목은 필수**이며, 본문과 꼬리말은 선택 사항이다.  <br/><br/>
 
 
-### 2. Commit Title (Type, subject)
+## 2. Commit Title (Type, subject)
 커밋 메세지의 제목 영역은 커밋 타입(Type), 커밋 주제(subject)로 이루어져 있다. <br/>
 ``type : subject`` 형식으로 이루어져 있으므로 공백의 사용에 주의하도록 한다. <br/><br/>
 
@@ -45,14 +45,14 @@ footer
 ```
 <br/>
 
-### 3. Commit Body
+## 3. Commit Body
 커밋 본문은 선택 사항이며, 커밋 내용에 대해 상세히 설명한다.<br/>
 본문은 다음의 규칙을 지킨다.<br/>
 - 본문은 한 줄당 80자 내로 작성한다.
 - 본문 내용은 양에 관계 없이 최대한 상세히 작성한다.
 - 본문 내용은 ``무엇을 변경했는지`` 또는 ``왜 변경했는지`` 를 중점적으로 설명한다. <br/><br/>
 
-### 4. Commit Footer
+## 4. Commit Footer
 커밋 꼬리말은 선택 사항이며, 이슈 트래킹을 위해 사용한다. <br/>
 꼬리말은 다음의 규칙을 지킨다.<br/>
 - ``이슈 트래커 유형 : #이슈 번호`` 형식으로 작성한다.<br/><br/>
@@ -73,7 +73,7 @@ footer
 ```
 <br/>
 
-### 5. Commit 예시
+## 5. Commit 예시
 ```
 Feat : 로그 출력 기능 추가
 
@@ -85,7 +85,7 @@ Related to: #46, #7
 ```
 <br/>
 
-### 6. Git Commit Message Template
+## 6. Git Commit Message Template
 ```
 # my commit message template
 # 본문과 푸터는 선택 사항입니다.
