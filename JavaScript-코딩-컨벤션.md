@@ -34,7 +34,7 @@ for (let i = 0; i < foo.length; i++) bar(foo[i]);
 // Yes
 if (shortCondition()) foo();
 ```
-1. 
+
 - 중괄호의 사용은 **Kernighan and Ritchie Style**에 따른다.
   1. 여는 중괄호 전에는 줄을 바꾸지 않는다.
   2. 여는 중괄호 이후에 줄을 바꾼다.
